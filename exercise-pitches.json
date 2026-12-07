@@ -1,0 +1,112 @@
+{
+  "half steps ascending": {
+    "referencePitches": [
+      "C4",
+      "C#4",
+      "D4"
+    ],
+    "intervalsSemitones": [
+      1,
+      1
+    ]
+  },
+  "half steps descending": {
+    "referencePitches": [
+      "D4",
+      "Db4",
+      "C4"
+    ],
+    "intervalsSemitones": [
+      -1,
+      -1
+    ]
+  },
+  "whole steps ascending": {
+    "referencePitches": [
+      "C4",
+      "D4",
+      "E4"
+    ],
+    "intervalsSemitones": [
+      2,
+      2
+    ]
+  },
+  "whole steps descending": {
+    "referencePitches": [
+      "E4",
+      "D4",
+      "C4"
+    ],
+    "intervalsSemitones": [
+      -2,
+      -2
+    ]
+  },
+  "triad ascending": {
+    "referencePitches": [
+      "C4",
+      "E4",
+      "G4"
+    ],
+    "intervalsSemitones": [
+      4,
+      3
+    ]
+  },
+  "triad descending": {
+    "referencePitches": [
+      "G4",
+      "E4",
+      "C4"
+    ],
+    "intervalsSemitones": [
+      -3,
+      -4
+    ]
+  },
+  "1 5 1 ascending": {
+    "referencePitches": [
+      "C4",
+      "G4",
+      "C5"
+    ],
+    "intervalsSemitones": [
+      7,
+      5
+    ]
+  },
+  "1 5 1 descending": {
+    "referencePitches": [
+      "C5",
+      "G4",
+      "C4"
+    ],
+    "intervalsSemitones": [
+      -5,
+      -7
+    ]
+  },
+  "octaves ascending": {
+    "referencePitches": [
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "intervalsSemitones": [
+      12,
+      12
+    ]
+  },
+  "octaves descending": {
+    "referencePitches": [
+      "C6",
+      "C5",
+      "C4"
+    ],
+    "intervalsSemitones": [
+      -12,
+      -12
+    ]
+  }
+}
